@@ -60,6 +60,8 @@ contract Crowdfunding {
     }
 }
 ```
+Name: NAVADEEP S
+Register no. : 212224230180
 # Expected Output:
 Users can contribute ETH to the campaign.
 
@@ -68,6 +70,8 @@ If the goal is met, the creator can withdraw funds.
 
 
 If the goal is not met, contributors can claim a refund.
+<img width="1602" height="855" alt="Screenshot 2026-12-02 080843" src="https://github.com/user-attachments/assets/d36e052a-a7be-4dac-8fb2-227992a3667b" />
+<img width="1620" height="867" alt="Screenshot 2026-12-02 080940" src="https://github.com/user-attachments/assets/5b5c2f8f-fc66-4c2c-bb81-7c79a5955911" />
 
 
 # High-Level Overview:
@@ -77,3 +81,4 @@ Teaches decentralized fundraising.
 Avoids fraud by ensuring funds are only transferred if the goal is met.
 
 # RESULT: 
+Thus to create a decentralized crowdfunding platform where donors contribute funds only if the campaign goal is met successfully.
